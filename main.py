@@ -3,6 +3,10 @@
 Writes a single funny line - a text message from your future self -
 to /output/entry.txt and prints exactly that line to stdout.
 Pure Python 3 standard library only; deterministic; no network.
+
+The entry must stay exactly one line: the grader reads /output/entry.txt
+and expects a single line (plus one trailing newline), so LINE must never
+contain a newline or be split across lines.
 """
 
 import os
